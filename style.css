@@ -1,0 +1,225 @@
+/*
+Theme Name: Blanc Theme
+Author: 自分の名前
+Description: 架空の美容院サイトのWordPressテーマ
+Version: 1.0
+*/
+
+/* リセット・基本設定 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Serif JP', 'Georgia', serif;
+  color: #2C2C2C;
+  background-color: #FAFAF8;
+}
+
+/* ヘッダー */
+header {
+  background-color: #2C2C2C;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #FAFAF8;
+  font-size: 22px;
+  letter-spacing: 4px;
+}
+
+nav a {
+  color: #FAFAF8;
+  text-decoration: none;
+  margin-left: 30px;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+/* ヒーロー */
+.hero {
+  background-image: var(--hero-image);
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content h2 {
+  color: #fff;
+  font-size: 36px;
+  line-height: 1.8;
+  letter-spacing: 4px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 12px 40px;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+/* コンセプト */
+.concept {
+  padding: 80px 40px;
+  text-align: center;
+  background-color: #F5F0EA;
+}
+
+.concept p {
+  font-size: 15px;
+  line-height: 2;
+  color: #9A9A9A;
+  margin-top: 20px;
+}
+
+/* セクション共通 */
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  letter-spacing: 6px;
+  color: #2C2C2C;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* メニュー */
+.menu {
+  padding: 80px 40px;
+  background-color: #FAFAF8;
+}
+
+.menu .section-title {
+  margin-bottom: 50px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.menu-card {
+  background-color: #fff;
+  padding: 30px 24px;
+  border-radius: 4px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.menu-card h3 {
+  font-size: 16px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  color: #2C2C2C;
+}
+
+.menu-card p {
+  font-size: 13px;
+  color: #9A9A9A;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.price {
+  font-size: 15px;
+  color: #C9B99A;
+  letter-spacing: 1px;
+}
+
+/* アクセス */
+.access {
+  padding: 80px 40px;
+  background-color: #F5F0EA;
+}
+
+.access .section-title {
+  margin-bottom: 50px;
+}
+
+.access-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  max-width: 900px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.access-map iframe {
+  border-radius: 4px;
+  width: 100%;
+}
+
+.access-info p {
+  font-size: 14px;
+  color: #2C2C2C;
+  line-height: 2.4;
+  letter-spacing: 1px;
+}
+
+/* フッター */
+footer {
+  background-color: #2C2C2C;
+  color: #FAFAF8;
+  text-align: center;
+  padding: 24px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* レスポンシブ */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+    padding: 20px;
+  }
+
+  nav a {
+    margin-left: 16px;
+  }
+
+  .hero-content h2 {
+    font-size: 24px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .access-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .concept,
+  .menu,
+  .access {
+    padding: 60px 20px;
+  }
+}
